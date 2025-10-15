@@ -1,0 +1,122 @@
+⚙️ Resumen del sistema de creación de habilidades con IA
+
+🎯 Objetivo general
+
+Crear un sistema reutilizable y modular capaz de analizar las reglas de cualquier universo de poder (como Hunter x Hunter, Jujutsu Kaisen, Dragon Ball, Marvel, DC, etc.) y permitir a los jugadores crear sus propias habilidades o técnicas equilibradas, lógicas y coherentes con ese sistema.
+
+
+---
+
+🧠 Arquitectura conceptual
+
+1. Entrada del usuario
+
+El jugador describe su habilidad, por ejemplo:
+
+> “Quiero una técnica que concentre energía maldita en las manos para generar ondas de choque.”
+
+
+
+2. Base de conocimiento
+
+Una base de datos JSON (o similar) contiene las reglas fundamentales del sistema de poder elegido, por ejemplo:
+
+Tipos de energía (aura, ki, energía maldita).
+
+Categorías o estilos (Enhancer, Manipulator, etc.).
+
+Principios o leyes (coste de aura, condiciones, limitaciones, etc.).
+
+
+Cada universo tiene su propio conjunto de reglas.
+👉 Ejemplo: “En el Nen, el tipo de categoría define cómo se manifiesta el poder”.
+
+3. IA Analizadora (modelo base entrenado)
+
+Una IA entrenada con ejemplos canónicos de habilidades:
+
+Aprende cómo se estructuran las técnicas.
+
+Entiende las reglas de balanceo.
+
+Evalúa si una nueva habilidad es válida, rota o inválida según las reglas.
+
+
+👉 Ejemplo: Si alguien crea una técnica sin coste ni condición, la IA la marcaría como inválida.
+
+4. Razonamiento y validación
+
+La IA evalúa:
+
+Tipo de energía usada.
+
+Categoría o combinación de categorías.
+
+Coste de energía / aura.
+
+Tiempo de uso o cooldown.
+
+Condiciones y limitaciones.
+
+Nivel de daño o impacto.
+
+
+Resultado → “Aprobada”, “Rota” o “Inválida” con una explicación del porqué.
+
+5. Generación visual y sonora
+
+Una segunda IA (o módulo generador) usa el resultado para crear:
+
+Sprites o animaciones 2D/3D de la técnica.
+
+Efectos visuales (VFX) y sonidos.
+
+Opcionalmente, una descripción en texto o narración.
+
+
+
+---
+
+⚔️ Ejemplo aplicado — Técnica maldita (Jujutsu Kaisen)
+
+Usuario:
+
+> “Quiero una técnica que me permita sellar la energía maldita del enemigo al tocarlo con mi mano derecha.”
+
+
+
+Proceso del sistema:
+
+1. Análisis del sistema:
+Detecta que pertenece al universo Jujutsu Kaisen → aplica las reglas de energía maldita, técnica innata y costo emocional.
+
+
+2. Evaluación de balance:
+
+Tipo: Técnica de restricción y manipulación.
+
+Costo: Alto consumo de energía maldita.
+
+Limitación: Solo puede usarse en contacto directo.
+
+Tiempo de uso: 5 segundos máximo.
+
+Contracondición: Si el usuario falla el toque, su energía se drena a la mitad.
+
+
+3. Resultado:
+✅ Técnica válida.
+🧩 Descripción generada por IA:
+
+> “Sello del Silencio”: canaliza energía maldita concentrada en la palma derecha. Al tocar al oponente, su flujo de energía se bloquea durante 5 segundos, impidiendo el uso de técnicas. Falla si el enemigo logra defenderse antes del contacto.
+
+
+4. Generación visual:
+
+Efecto visual: un brillo violeta oscuro rodea la mano.
+
+Sonido: pulso grave seguido de un silencio abrupto.
+
+Animación: descarga de energía en forma de runas al impactar.
+
+---
